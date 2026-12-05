@@ -2,7 +2,7 @@
 
 **Screening for elevated depressive symptoms from clinical interview recordings, using speech and text**
 
-A research project in the module Project Work at the Chair for Embedded Systems, University of Siegen (April 2025 to March 2026), carried out by Umair Talib with one co-author. The diarization, transcription and feature extraction pipeline and its window-level results are described in a paper at CoDIT 2026, published by IEEE (see [Publication](#publication)).
+A research project in the module Project Work at the Chair for Embedded Systems, University of Siegen (April 2025 to March 2026), carried out by Umair Talib with one co-author. The diarization, transcription and feature extraction pipeline and its window-level results are described in a paper at CoDIT 2026, published by IEEE. The attention-based LLM explanations and the dashboard are described in a paper at COINS 2026, also published by IEEE, with Umair Talib as first author (see [Publications](#publications)).
 
 > **Research code, not a medical device.** The code was written for a university project and is not clinically validated. The target label is a PHQ-8 score of 10 or more, a common screening cut-off for elevated depressive symptoms. It is not a diagnosis, and the model must not be used to diagnose anyone.
 
@@ -12,9 +12,9 @@ A research project in the module Project Work at the Chair for Embedded Systems,
 
 | What was measured | Result | Source |
 | --- | --- | --- |
-| Interviewer contamination in participant transcripts, before and after the text filter | 14.18% → 1.09% | Paper |
-| Diarization error rate (DER) and word error rate (WER) | 4.2% and 12.0% | Paper |
-| Window-level ROC-AUC on the validation set in the Phase 3 ablation: fusion, audio only, text only | 0.659, 0.633, 0.503 | Paper, [Phase 3 report](docs/reports/PHASE3_MULTIMODAL_FUSION_REPORT.pdf) |
+| Interviewer contamination in participant transcripts, before and after the text filter | 14.18% → 1.09% | CoDIT paper |
+| Diarization error rate (DER) and word error rate (WER) | 4.2% and 12.0% | CoDIT paper |
+| Window-level ROC-AUC on the validation set in the Phase 3 ablation: fusion, audio only, text only | 0.659, 0.633, 0.503 | CoDIT paper, [Phase 3 report](docs/reports/PHASE3_MULTIMODAL_FUSION_REPORT.pdf) |
 | Session-level ROC-AUC on the held-out test set (56 participants: 17 with PHQ-8 of 10 or more, 39 below) | 0.614 (95% CI 0.454 to 0.771) | [Phase 4 report](docs/reports/PHASE4_TECHNICAL_REPORT.pdf) |
 | F1 on the same test set | 0.566 (95% CI 0.385 to 0.712) | Phase 4 report |
 | Recall, precision and specificity on the same test set, at a threshold of 0.160 chosen on the validation set | 88.2% (15 of 17), 41.7% (15 of 36), 46.2% (18 of 39) | Phase 4 report |
@@ -83,10 +83,12 @@ The project uses the Extended Distress Analysis Interview Corpus (E-DAIC), which
 
 ---
 
-## Publication
+## Publications
+
+U. Talib, U. Oleh, M. A. Alam, and R. Obermaisser, "The Glass Box Psychiatrist: Grounding LLM Clinical Narratives in Multimodal Transformer Attention Rollouts," in *Proc. 2026 IEEE Int. Conf. Omni Layer Intelligent Systems (COINS)*, Bologna, Italy, Sep. 2026, pp. 1–8, doi: [10.1109/COINS69995.2026.11715641](https://doi.org/10.1109/COINS69995.2026.11715641).
 
 U. Oleh, U. Talib, M. A. Alam, and R. Obermaisser, "Leakage-Resilient Diarization and Feature Extraction Framework for Robust Multimodal Mental Health Corpora," in *Proc. 12th Int. Conf. Control, Decision and Information Technologies (CoDIT)*, Bari, Italy, Jul. 2026, pp. 2508–2512, doi: [10.1109/CoDIT70676.2026.11630977](https://doi.org/10.1109/CoDIT70676.2026.11630977).
 
 ---
 
-**Status:** all six phases were completed within the project (April 2025 to March 2026). README updated in November 2026.
+**Status:** all six phases were completed within the project (April 2025 to March 2026). README updated in December 2026.
